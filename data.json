@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-28T00:33:06+08:00",
+  "updated": "2026-11-29T00:28:59+08:00",
   "deals": [
     {
       "id": "kal-cashandmiles-2611",
@@ -69,28 +69,6 @@
         "desc": "Award tickets from Incheon to Phuket, Chiang Mai and Ho Chi Minh City, and Busan to Da Nang, cost 7,000 fewer miles return. Selected flights and seats only.",
         "condition": "Only for flights departing by 30 Nov.",
         "cta": "See routes"
-      }
-    },
-    {
-      "id": "npay-facesign-10-2611",
-      "cat": "npay",
-      "type": "cond",
-      "title": "네이버페이 얼굴결제(페이스사인) 10% 적립",
-      "reward": "결제금액의 10% 포인트",
-      "desc": "Npay 커넥트 단말기가 있는 매장에서 페이스사인으로 결제하면 10%를 포인트로 돌려줘요.",
-      "condition": "한국 오프라인 가맹점에서만 쓸 수 있어요",
-      "end": "2026-11-30",
-      "added": "2026-11-21",
-      "url": "https://biz.sbs.co.kr/amp/article/20000339581",
-      "cta": "자세히 보기",
-      "region": "kr",
-      "abroad": false,
-      "en": {
-        "title": "Naver Pay face payment (FaceSign): 10% back",
-        "reward": "10% of the payment in points",
-        "desc": "Pay with FaceSign at stores with an Npay Connect terminal and get 10% back in points.",
-        "condition": "In-store in Korea only.",
-        "cta": "Learn more"
       }
     },
     {
@@ -505,29 +483,6 @@
       }
     },
     {
-      "id": "oz-jeju-mileage-2611",
-      "cat": "air",
-      "region": "kr",
-      "type": "cond",
-      "title": "아시아나 김포-제주 마일리지 좌석 최대 오픈",
-      "reward": "김포↔제주 일부 편 마일리지 좌석 최대 오픈",
-      "desc": "11월 30일까지 김포·제주 노선 일부 항공편(OZ8905·8955·8985, OZ8902·8966·8996)에 마일리지 좌석을 최대한 열어줘요. 예약과 탑승 모두 11월 30일까지예요.",
-      "condition": "아시아나 마일리지로 발권하고 세금·유류할증료는 따로 내야 하며, 만석인 편은 안 돼요.",
-      "start": "2026-11-09",
-      "end": "2026-11-30",
-      "added": "2026-11-23",
-      "url": "https://flyasiana.com/C/KR/KO/event/detail/CM202610290002530931",
-      "cta": "좌석 보기",
-      "abroad": false,
-      "en": {
-        "title": "Asiana: more award seats on Gimpo–Jeju",
-        "reward": "Maximum award seats on selected Gimpo–Jeju flights",
-        "desc": "Asiana is opening as many award seats as possible on selected Gimpo–Jeju flights (OZ8905/8955/8985, OZ8902/8966/8996). Booking and travel both end on 30 Nov.",
-        "condition": "Book with Asiana miles and pay taxes and fuel surcharges separately. Not available on full flights.",
-        "cta": "Check seats"
-      }
-    },
-    {
       "id": "sg-vivocity-mario-holiday-2611",
       "cat": "sg",
       "region": "sg",
@@ -630,29 +585,6 @@
           "If a ticket is too much, Cash & Miles or partner vouchers let you use small amounts"
         ],
         "cta": "See validity rules"
-      }
-    },
-    {
-      "id": "oz-intl-mileage-seats-2611",
-      "cat": "air",
-      "region": "kr",
-      "type": "cond",
-      "title": "아시아나 국제선 마일리지 좌석 최대 오픈",
-      "reward": "인천↔나리타·오사카·베이징·하노이·마닐라 일부 편 마일리지 좌석 최대 오픈",
-      "desc": "12월 10일까지 인천과 나리타·오사카·베이징·하노이·마닐라를 오가는 일부 항공편에 마일리지 좌석을 최대한 열어줘요. 올해 사라질 마일리지를 쓰기 좋은 기회예요.",
-      "condition": "아시아나 마일리지로 12월 10일까지 예약하고 탑승해야 하며, 세금·유류할증료는 따로 내고 만석인 편은 안 돼요.",
-      "start": "2026-09-30",
-      "end": "2026-12-10",
-      "added": "2026-11-25",
-      "url": "https://flyasiana.com/C/KR/KO/event/detail/CM202609080002530424",
-      "cta": "좌석 보기",
-      "abroad": true,
-      "en": {
-        "title": "Asiana: more award seats on international routes",
-        "reward": "Maximum award seats on selected Incheon flights to/from Narita, Osaka, Beijing, Hanoi and Manila",
-        "desc": "Until 10 Dec, Asiana is opening as many award seats as possible on selected flights between Incheon and Narita, Osaka, Beijing, Hanoi and Manila. A good way to use miles that expire this year.",
-        "condition": "Book and fly with Asiana miles by 10 Dec. Taxes and fuel surcharges are extra, and full flights are excluded.",
-        "cta": "Check seats"
       }
     },
     {
@@ -939,6 +871,72 @@
         "desc": "The PokéXciting! Stage at Changi T3 (public area, Level 2) puts on a light and snow show every evening. Shows are at 7.30pm and 8.30pm Mon–Thu, with an extra 9.30pm show Fri–Sun, and anyone can watch without a flight, purchase or registration.",
         "condition": "The snow show and photo spots are free; Pokémon premiums (S$60 spend) and the Memory Challenge (S$100 spend) need a purchase.",
         "cta": "View event"
+      }
+    },
+    {
+      "id": "npay-clicks-20261129",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (11/29)",
+      "reward": "링크마다 소액 네이버페이 포인트 (클릭 합계 약 28원)",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-11-29",
+      "added": "2026-11-29",
+      "url": "https://bbs.ruliweb.com/nin/board/1020/read/109451",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (29 Nov)",
+        "reward": "Small Naver Pay points per link (about ₩28 in total from clicks)",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "goodprice-survey-2611",
+      "cat": "gov",
+      "region": "kr",
+      "type": "entry",
+      "title": "착한가격업소 만족도 설문하고 상품권 추첨",
+      "reward": "추첨 100명 편의점 모바일 상품권 5천 원, 우수 의견 3명 아이스크림 상품권 1만 원",
+      "desc": "정부 착한가격업소 누리집이 5분 정도 걸리는 이용자 만족도 설문을 받아요. 설문을 마치고 개인정보 수집·이용에 동의하면 추첨 대상이 돼요.",
+      "condition": "상품권은 설문에 적은 휴대전화 번호로 보내고, 당첨자는 12월 중 누리집 공지사항에 올라와요.",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
+      "added": "2026-11-29",
+      "url": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
+      "cta": "설문 공지 보기",
+      "abroad": true,
+      "en": {
+        "title": "Good Price Shops survey: enter a gift-voucher draw",
+        "reward": "₩5,000 convenience-store mobile voucher for 100 people by draw; ₩10,000 ice-cream voucher for 3 best comments",
+        "desc": "The government's Good Price Shops website is running a 5-minute user satisfaction survey. Finish it and agree to the personal-data consent to enter the draw.",
+        "condition": "Vouchers go to the phone number you enter in the survey, and winners are posted on the site's notice board in December.",
+        "cta": "View survey notice"
+      }
+    },
+    {
+      "id": "sg-ralphlauren-holiday-mbs-2611",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "마리나베이샌즈 랄프로렌 홀리데이, 야외 아이스링크 무료",
+      "reward": "45분 아이스스케이팅 무료(스케이트·보호대 포함), 리스 만들기·포토존 무료",
+      "desc": "마리나베이샌즈 이벤트 플라자(1층 야외)에 랄프로렌 크리스마스 공간이 열려 매일 오전 10시부터 오후 10시까지 운영해요. 입장과 45분 스케이트 세션이 무료이고, 일부 주말에는 크리스마스 리스 만들기도 무료로 해요.",
+      "condition": "입장과 스케이트는 공식 사이트에서 미리 온라인 등록해야 하고, 아이스크림 샌드위치(S$12) 같은 먹거리는 따로 사야 해요.",
+      "end": "2026-12-26",
+      "added": "2026-11-29",
+      "url": "https://www.ralphlaurenholiday.sg/",
+      "source_url": "https://elle.com.sg/life-culture/ralph-lauren-holiday-experience-marina-bay-sands-singapore-2026/",
+      "cta": "등록하러 가기",
+      "citizen_only": false,
+      "en": {
+        "title": "Ralph Lauren Holiday Experience at MBS: free outdoor ice rink",
+        "reward": "Free 45-minute ice-skating session (skates and gear included), free wreath-making and photo spots",
+        "desc": "Ralph Lauren's Christmas village at the Marina Bay Sands Event Plaza (Level 1, outdoors) is open daily from 10am to 10pm. Entry and 45-minute skating sessions are free, and wreath-making is free on selected weekends.",
+        "condition": "Register online in advance on the official site for entry and skating; food such as the ice-cream sandwich (S$12) is paid.",
+        "cta": "Register now"
       }
     }
   ],
