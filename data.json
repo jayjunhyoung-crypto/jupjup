@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-29T00:28:59+08:00",
+  "updated": "2026-11-30T00:35:24+08:00",
   "deals": [
     {
       "id": "kal-cashandmiles-2611",
@@ -46,29 +46,6 @@
         "desc": "Buy a ticket on the Korean Air website, then enter on the event page. Winners are announced on 8 Dec.",
         "condition": "You need a ticket number bought on the website (13 digits starting with 180).",
         "cta": "Enter now"
-      }
-    },
-    {
-      "id": "kal-hotpick-sea-2611",
-      "cat": "air",
-      "type": "cond",
-      "title": "보너스 핫픽 동남아 왕복 7천 마일 할인",
-      "reward": "일반석 왕복 40,000 → 33,000마일",
-      "desc": "인천 출발 푸껫, 치앙마이, 호찌민과 부산 출발 다낭 마일리지 항공권이 왕복 7천 마일 싸져요. 지정된 편명과 좌석에만 적용돼요.",
-      "condition": "11월 30일까지 출발하는 항공편만 해당돼요",
-      "start": "2026-10-25",
-      "end": "2026-11-30",
-      "added": "2026-11-21",
-      "url": "https://www.koreanair.com/contents/promotion/list/2026/26winterhotpick",
-      "cta": "노선 보기",
-      "region": "kr",
-      "abroad": true,
-      "en": {
-        "title": "Bonus Hot Pick: 7,000 miles off Southeast Asia awards",
-        "reward": "Economy return 40,000 → 33,000 miles",
-        "desc": "Award tickets from Incheon to Phuket, Chiang Mai and Ho Chi Minh City, and Busan to Da Nang, cost 7,000 fewer miles return. Selected flights and seats only.",
-        "condition": "Only for flights departing by 30 Nov.",
-        "cta": "See routes"
       }
     },
     {
@@ -874,26 +851,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261129",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (11/29)",
-      "reward": "링크마다 소액 네이버페이 포인트 (클릭 합계 약 28원)",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-11-29",
-      "added": "2026-11-29",
-      "url": "https://bbs.ruliweb.com/nin/board/1020/read/109451",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (29 Nov)",
-        "reward": "Small Naver Pay points per link (about ₩28 in total from clicks)",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "goodprice-survey-2611",
       "cat": "gov",
       "region": "kr",
@@ -937,6 +894,60 @@
         "desc": "Ralph Lauren's Christmas village at the Marina Bay Sands Event Plaza (Level 1, outdoors) is open daily from 10am to 10pm. Entry and 45-minute skating sessions are free, and wreath-making is free on selected weekends.",
         "condition": "Register online in advance on the official site for entry and skating; food such as the ice-cream sandwich (S$12) is paid.",
         "cta": "Register now"
+      }
+    },
+    {
+      "id": "sg-mbsc2027-pacx-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "마리나베이 카운트다운 2027, PACX 나이츠 무료 입장·불꽃놀이",
+      "reward": "아시아 팝컬처 축제 PACX Nights 무료 입장, 12월 31일 불꽃놀이 무료 관람",
+      "desc": "12월 23일부터 31일까지 베이프런트 이벤트 스페이스에서 아시아 팝컬처 축제 PACX Nights가 무료로 열리고, 26~31일 저녁 8시 30분~10시 30분에는 풀러턴 호텔 외벽에 조명 작품이 비춰져요. 12월 31일 밤 10시 30분부터 새해 첫 몇 분까지 마리나베이에서 네 번에 나눠 불꽃놀이를 해요.",
+      "condition": "12월 31일 밤에는 PACX 입장 인원이 제한될 수 있어서 일찍 가는 게 좋아요.",
+      "start": "2026-12-23",
+      "end": "2026-12-31",
+      "added": "2026-11-30",
+      "url": "https://www.marinabaycountdown.gov.sg/",
+      "source_url": "https://www.ura.gov.sg/news/media/pr26-82/",
+      "cta": "행사 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Marina Bay Singapore Countdown 2027: free PACX Nights and fireworks",
+        "reward": "Free entry to the PACX Nights Asian pop-culture festival and free 31 Dec fireworks",
+        "desc": "PACX Nights, a free Asian pop-culture festival, runs at the Bayfront Event Space from 23 to 31 Dec, and light artworks are projected on The Fullerton Hotel from 8.30pm to 10.30pm on 26–31 Dec. On 31 Dec, a four-part fireworks show over Marina Bay starts at 10.30pm and runs into the first minutes of 2027.",
+        "condition": "PACX capacity may be limited on New Year's Eve, so go early.",
+        "cta": "View event info"
+      }
+    },
+    {
+      "id": "kpass-youth-20pct-1201",
+      "cat": "gov",
+      "region": "kr",
+      "type": "info",
+      "title": "12월 1일부터 청소년도 교통비 20% 환급",
+      "desc": "12월 1일부터 만 13~18세도 모두의카드(K-패스)로 대중교통비의 20%를 돌려받을 수 있어요. 카드를 발급받은 뒤 모두의카드 앱이나 누리집에 가입하고 카드를 등록해야 환급이 시작돼요.",
+      "points": [
+        "농협·신한·우리·하나·KB국민·IBK기업 등 카드사에서 13~18세용 선불·체크카드를 발급해요",
+        "20% 정률 환급과 정액형 중 더 많이 돌려받는 쪽이 자동으로 적용돼요",
+        "한 달에 대중교통을 15번 이상 타야 환급 대상이 돼요"
+      ],
+      "badge": "12/1부터",
+      "added": "2026-11-30",
+      "url": "https://korea-pass.kr/",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976628",
+      "cta": "모두의카드 누리집",
+      "abroad": false,
+      "en": {
+        "title": "From 1 Dec, teens get 20% back on public transport",
+        "desc": "From 1 Dec, 13–18-year-olds can get 20% of their public transport fares back with the Modu-ui Card (K-Pass). Get a card, sign up on the Modu-ui Card app or website and register the card to start receiving refunds.",
+        "points": [
+          "Card issuers such as NH, Shinhan, Woori, Hana, KB Kookmin and IBK offer prepaid or debit cards for ages 13–18",
+          "You automatically get whichever pays more: the 20% rate or the flat-rate option",
+          "You need at least 15 public transport trips a month to qualify"
+        ],
+        "badge": "From 1 Dec",
+        "cta": "Modu-ui Card website"
       }
     }
   ],
