@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-01T00:39:27+08:00",
+  "updated": "2026-12-02T00:43:45+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -107,30 +107,6 @@
         "desc": "Fake event sites pretending to be Toss are asking for personal details and SMS codes. Only trust events shown inside the Toss app.",
         "badge": "Warning",
         "cta": "Read notice"
-      }
-    },
-    {
-      "id": "nts-eitc-late-2611",
-      "cat": "gov",
-      "region": "kr",
-      "type": "free",
-      "title": "근로·자녀장려금 기한 후 신청 12월 1일 마감",
-      "reward": "장려금 산정액의 95% (2027년 1월 15일 지급 예정)",
-      "desc": "5월 정기 신청을 놓쳤어도 12월 1일까지 신청하면 장려금의 95%를 받을 수 있어요. 안내문을 받았다면 모바일 안내문이나 ARS(1544-9944)로 간단히 신청돼요.",
-      "condition": "2025년 총소득이 단독 2,200만·홑벌이 3,200만·맞벌이 4,400만 원 미만이고 재산이 2.4억 원 미만인 가구가 대상이에요.",
-      "start": "2026-06-02",
-      "end": "2026-12-01",
-      "added": "2026-11-22",
-      "url": "https://www.hometax.go.kr",
-      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148974865",
-      "cta": "신청하러 가기",
-      "abroad": false,
-      "en": {
-        "title": "Late application for earned income tax credit closes 1 Dec",
-        "reward": "95% of the credit (paid around 15 Jan 2027)",
-        "desc": "Missed the May application? Apply by 1 Dec to get 95% of the credit. If you got a notice, you can apply via the mobile notice or ARS (1544-9944).",
-        "condition": "2025 household income under ₩22M (single), ₩32M (one earner) or ₩44M (dual earners), and assets under ₩240M.",
-        "cta": "Apply"
       }
     },
     {
@@ -296,34 +272,6 @@
         "desc": "VivoCity has a 10m Mario inflatable and six festive zones, with snowfall shows Tue–Sun at 7.30pm and 8.30pm. Stamp four Mario character designs at embossing stations around the mall to make a free gift tag.",
         "condition": "Viewing and stamping are free for everyone. The December Mario & Luigi meet-and-greet needs a same-day receipt of S$100 or more.",
         "cta": "View event"
-      }
-    },
-    {
-      "id": "sg-krisflyer-fee-1201",
-      "cat": "air",
-      "region": "sg",
-      "type": "info",
-      "title": "KrisFlyer 오프라인 처리 수수료 12월 1일부터 두 배",
-      "desc": "12월 1일부터 콜센터나 카운터 같은 오프라인 창구에서 마일 항공권이나 회원 업무를 처리하면 수수료가 두 배로 올라요. 웹사이트나 앱에서 직접 처리하면 이 수수료를 피할 수 있어요.",
-      "points": [
-        "오프라인 처리 수수료: US$25 또는 2,500마일 → US$50 또는 5,000마일",
-        "PPS Club 회원과 보조 카드 회원은 면제",
-        "2027년 1월부터 마일스톤 리워드가 바뀌고, 12월 31일까지 쌓은 리워드는 기존 기준을 따라요"
-      ],
-      "end": "2026-12-01",
-      "added": "2026-11-24",
-      "url": "https://www.singaporeair.com/en_UK/ae/ppsclub-krisflyer/programme-updates-2027/",
-      "cta": "공지 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "KrisFlyer offline service fee doubles from 1 Dec",
-        "desc": "From 1 Dec, award bookings and membership services handled offline (call centre or counter) cost twice as much. Doing it yourself on the website or app avoids this fee.",
-        "points": [
-          "Offline service fee: US$25 or 2,500 miles → US$50 or 5,000 miles",
-          "Waived for PPS Club members and supplementary cardholders",
-          "Milestone rewards change from Jan 2027; rewards earned by 31 Dec keep the current structure"
-        ],
-        "cta": "Read notice"
       }
     },
     {
@@ -721,26 +669,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261201",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/1)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-01",
-      "added": "2026-12-01",
-      "url": "https://eomisae.co.kr/ec/213818621",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (1 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "hanamoney-treasure-2612",
       "cat": "card",
       "region": "kr",
@@ -842,6 +770,188 @@
           "Monthly pass prices remain unchanged"
         ],
         "cta": "Read more"
+      }
+    },
+    {
+      "id": "npay-clicks-20261202",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/2)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-02",
+      "added": "2026-12-02",
+      "url": "https://eomisae.co.kr/ec/213989942",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (2 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "kbank-manbogi-launch-2612",
+      "cat": "etc",
+      "region": "kr",
+      "type": "entry",
+      "title": "케이뱅크 '뚜벅뚜벅 만보기' 가입하고 현금 추첨",
+      "reward": "추첨으로 2,000명에게 1천 원~30만 원 (중복 당첨 가능)",
+      "desc": "케이뱅크 앱 이벤트 페이지에서 참여 버튼을 누르고 새 만보기 서비스에 가입하면 1,000명을 뽑아 1천 원을 줘요. 7일 챌린지에 참여하면 950명에게 5천 원, 챌린지에 성공하면 50명에게 30만 원을 추첨해 줘요.",
+      "condition": "케이뱅크 앱 회원이어야 하고, 당첨자를 뽑을 때까지 만보기 가입을 유지해야 해요.",
+      "end": "2026-12-31",
+      "added": "2026-12-02",
+      "url": "https://www.newspim.com/news/view/20261130000346",
+      "source_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=370868",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Kbank: join the new step counter for a cash draw",
+        "reward": "2,000 winners get ₩1,000 to ₩300,000 (you can win more than once)",
+        "desc": "Tap join on the event page in the Kbank app and sign up for the new step counter to enter a draw for ₩1,000 (1,000 winners). Joining the 7-day challenge enters you for ₩5,000 (950 winners), and completing it for ₩300,000 (50 winners).",
+        "condition": "You need a Kbank app account and must keep the step counter on until the draw.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "hanabank-gd-card-alert-2612",
+      "cat": "etc",
+      "region": "kr",
+      "type": "entry",
+      "title": "하나원큐 나라사랑카드 G-DRAGON 에디션 알림 신청하고 추첨",
+      "reward": "아이패드 프로 13(1명), 외식 이용권 20만 원(3명), 메가MGC커피 쿠폰(500명)",
+      "desc": "하나원큐 앱 이벤트 페이지에서 '알림 받기'만 누르면 응모돼요. 카드 출시일에 문자로 안내가 와요.",
+      "condition": "하나원큐에 로그인할 수 있는 하나은행 고객이어야 하고, 카드 발급은 필요 없어요.",
+      "end": "2026-12-15",
+      "added": "2026-12-02",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75925",
+      "source_url": "https://www.seoultimes.news/news/article.html?no=2000102938",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Hana 1Q: sign up for the G-DRAGON card alert and enter a draw",
+        "reward": "iPad Pro 13 (1), ₩200,000 dining pass (3), Mega MGC Coffee coupon (500)",
+        "desc": "Just tap 'Get notified' on the event page in the Hana 1Q app to enter. You'll get a text on the card's launch day.",
+        "condition": "You need a Hana Bank login for Hana 1Q; no card application is required.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "hanacard-randombox-2611",
+      "cat": "card",
+      "region": "kr",
+      "type": "cond",
+      "title": "하나카드 1원 결제하고 100% 당첨 랜덤박스",
+      "reward": "레고, 올리브영 3만 원권, 메가커피 아메리카노, GS25 1천 원권, 10하나머니 중 하나",
+      "desc": "이벤트 페이지에서 간편 응모한 뒤 하나Pay로 1원을 결제하면 랜덤박스를 열어 무조건 하나를 받아요. 주마다 1번, 수요일엔 1번 더 열 수 있고 수요일 1등은 다이슨 드라이어로 바뀌어요.",
+      "condition": "하나 개인 신용·체크카드가 있어야 하고(하나BC·토스제휴·선불카드 제외), 1원은 상품권 결제로 승인돼요.",
+      "start": "2026-11-30",
+      "end": "2026-12-27",
+      "added": "2026-12-02",
+      "url": "https://m.hanacard.co.kr/MKEVT1010M.web?EVN_SEQ=7254",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Hana Card: pay ₩1 for a guaranteed-win random box",
+        "reward": "One of: LEGO, ₩30,000 Olive Young voucher, Mega Coffee Americano, ₩1,000 GS25 voucher, or 10 Hana Money",
+        "desc": "Enter on the event page, then pay ₩1 with Hana Pay to open a random box that always wins a prize. You get one box a week plus an extra on Wednesdays, when the top prize becomes a Dyson travel hair dryer.",
+        "condition": "Requires a Hana personal credit or check card (excluding Hana BC, Toss co-brand and prepaid cards); the ₩1 is approved as a gift-voucher purchase.",
+        "cta": "View promotion"
+      }
+    },
+    {
+      "id": "shinhan-soltravel-yearend-2612",
+      "cat": "card",
+      "region": "kr",
+      "type": "cond",
+      "title": "신한 SOL트래블 체크, 해외 결제 3만 원만 써도 포인트 추첨",
+      "reward": "추첨으로 마이신한포인트 3만P(1,026명)·1만P(700명), 투썸 아메리카노(300명)",
+      "desc": "이벤트에 응모하고 SOL트래블 체크카드로 국내외 합쳐 3만 원 이상 쓰면 3만P 추첨 대상이 돼요. 해외에서 부족금액 자동결제를 쓰면 커피, 새로 발급하면 1만P 추첨에도 들어가요.",
+      "condition": "만 19세 이상 SOL트래블(마스터)·SOL트립앤샵(VISA) 체크카드 이용자가 대상이고, 응모가 따로 필요해요.",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "added": "2026-12-02",
+      "url": "https://www.thevaluenews.co.kr/news/203853",
+      "source_url": "https://www.g-enews.com/article/Finance/2026/12/202612011558329206bb91c46fcd_1",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Shinhan SOL Travel check card: spend ₩30,000 (overseas counts) for a points draw",
+        "reward": "Draw for 30,000 My Shinhan Points (1,026), 10,000 points (700), or a Twosome Americano (300)",
+        "desc": "Enter the event and spend ₩30,000 or more in total at home or abroad with a SOL Travel check card to join the 30,000-point draw. Using the overseas auto top-up enters you for coffee, and a new card enters you for 10,000 points.",
+        "condition": "For SOL Travel (Mastercard) and SOL Trip & Shop (Visa) check card users aged 19+; you must enter separately.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "seoul-boduritv-sub-2611",
+      "cat": "gov",
+      "region": "kr",
+      "type": "entry",
+      "title": "서울시 보들이TV 구독·댓글 남기고 편의점 상품권 추첨",
+      "reward": "편의점 상품권 5천 원 (당첨 인원 비공개)",
+      "desc": "서울시보건환경연구원 유튜브 '보들이TV' 이벤트 영상을 보고 구독과 댓글을 남긴 뒤, 인증 화면 두 장을 안내 링크로 올리면 응모돼요. 결과는 12월 7일에 홈페이지와 문자로 알려줘요.",
+      "condition": "누구나 참여할 수 있고 유튜브 계정만 있으면 돼요.",
+      "start": "2026-11-24",
+      "end": "2026-12-06",
+      "added": "2026-12-02",
+      "url": "https://mediahub.seoul.go.kr/missions/2000324",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Seoul's Boduri TV: subscribe and comment to win a convenience store voucher",
+        "reward": "₩5,000 convenience store voucher (number of winners not stated)",
+        "desc": "Watch the event video on the Seoul Institute of Health and Environment's 'Boduri TV' YouTube channel, subscribe and comment, then upload two proof screenshots via the linked form. Winners are announced on 7 Dec on the website and by text.",
+        "condition": "Open to anyone with a YouTube account.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-google-pixel-space-2611",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "오차드 구글 픽셀 스페이스, 포토부스 찍고 한정 굿즈 받기",
+      "reward": "구글 한정판 굿즈(현장 증정, 재고 소진 시 종료)",
+      "desc": "만다린 갤러리 앞 구글 픽셀 스페이스 팝업에서 크리스마스 포토부스로 사진을 찍고 SNS에 올리면 한정판 굿즈를 바로 받아요. 매일 오전 10시~밤 10시에 열고 마지막 입장은 9시 30분이에요.",
+      "condition": "사진을 SNS에 올려야 하고 구매는 필요 없어요.",
+      "start": "2026-11-20",
+      "end": "2026-12-06",
+      "added": "2026-12-02",
+      "url": "https://store.google.com/sg/magazine/google-pixel-space?hl=en-GB",
+      "cta": "행사 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Google Pixel Space on Orchard: snap a photo, get free limited-edition swag",
+        "reward": "Limited-edition Google swag on the spot (while stocks last)",
+        "desc": "At the Google Pixel Space pop-up outside Mandarin Gallery, take a photo in the festive photobooth, share it on social media and pick up limited-edition swag on the spot. Open daily 10am to 10pm, last entry 9:30pm.",
+        "condition": "You need to share your photo on social media; no purchase is needed.",
+        "cta": "View event info"
+      }
+    },
+    {
+      "id": "sg-capitaland-bearista-contest-2611",
+      "cat": "sg",
+      "region": "sg",
+      "type": "entry",
+      "title": "캐피타랜드 몰 베어리스타 사진 올리고 스타벅스 머그 추첨",
+      "reward": "캐피타랜드 한정 스타벅스 머그 + 베어리스타 인형 세트(36.90달러 상당, 8명)",
+      "desc": "캐피타랜드 몰에 있는 대형 베어리스타 풍선과 사진을 찍어 피드에 올리면 응모돼요. @CapitaLandMallsSG, @StarbucksSG, @CapitaStarSG를 팔로우하고 태그한 뒤 친구 한 명도 태그해요.",
+      "condition": "공개 계정이어야 하고 구매는 필요 없어요.",
+      "start": "2026-11-11",
+      "end": "2026-12-11",
+      "added": "2026-12-02",
+      "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/november/capitaland-brews-up-christmas-magic-with-singapores-largest-starbucks-holiday-takeover.html",
+      "cta": "공지 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "CapitaLand malls: post a Bearista photo to win a Starbucks mug",
+        "reward": "CapitaLand-exclusive Starbucks mug with Bearista plush (worth $36.90, 8 winners)",
+        "desc": "Take a photo with a giant Bearista inflatable at a CapitaLand mall and post it to your feed. Follow and tag @CapitaLandMallsSG, @StarbucksSG and @CapitaStarSG, and tag a friend.",
+        "condition": "Your account must be public; no purchase is needed.",
+        "cta": "View announcement"
       }
     }
   ],
