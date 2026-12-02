@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-02T00:43:45+08:00",
+  "updated": "2026-12-03T00:34:26+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -429,29 +429,6 @@
       }
     },
     {
-      "id": "musinsa-mujinjang-openrun-2611",
-      "cat": "shop",
-      "region": "kr",
-      "type": "free",
-      "title": "무신사 블프 '오픈런 뽑기' 하루 두 번 무료",
-      "reward": "최대 80% 쿠폰, 무신사머니·적립금 최대 1만 원",
-      "desc": "무신사 무진장 겨울 블랙프라이데이 기간에 매일 오전 10시와 저녁 7시에 오픈런 뽑기를 할 수 있어요. 할인 쿠폰이나 무신사머니, 적립금이 나오고 아이디당 최대 21번까지 뽑을 수 있어요.",
-      "condition": "무신사 회원이어야 하고 마케팅·야간 푸시 수신에 동의해야 하며, 무신사머니는 12월 2일까지 가입해야 받아요.",
-      "start": "2026-11-22",
-      "end": "2026-12-02",
-      "added": "2026-11-27",
-      "url": "https://www.musinsa.com/content/1569521073297955688",
-      "cta": "안내 보기",
-      "abroad": true,
-      "en": {
-        "title": "Musinsa Black Friday 'Open-run draw', free twice a day",
-        "reward": "Coupons up to 80% off, up to ₩10,000 in Musinsa Money or reward points",
-        "desc": "During Musinsa's winter Black Friday sale you can do the Open-run draw every day at 10am and 7pm (KST). Prizes are discount coupons, Musinsa Money or reward points, with up to 21 draws per account.",
-        "condition": "Musinsa members only, with marketing and night-time push consent. Musinsa Money prizes need a Musinsa Money signup by 2 Dec.",
-        "cta": "Read details"
-      }
-    },
-    {
       "id": "hanasec-taekwonv-checkin-2611",
       "cat": "etc",
       "region": "kr",
@@ -773,26 +750,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261202",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/2)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-02",
-      "added": "2026-12-02",
-      "url": "https://eomisae.co.kr/ec/213989942",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (2 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "kbank-manbogi-launch-2612",
       "cat": "etc",
       "region": "kr",
@@ -862,30 +819,6 @@
       }
     },
     {
-      "id": "shinhan-soltravel-yearend-2612",
-      "cat": "card",
-      "region": "kr",
-      "type": "cond",
-      "title": "신한 SOL트래블 체크, 해외 결제 3만 원만 써도 포인트 추첨",
-      "reward": "추첨으로 마이신한포인트 3만P(1,026명)·1만P(700명), 투썸 아메리카노(300명)",
-      "desc": "이벤트에 응모하고 SOL트래블 체크카드로 국내외 합쳐 3만 원 이상 쓰면 3만P 추첨 대상이 돼요. 해외에서 부족금액 자동결제를 쓰면 커피, 새로 발급하면 1만P 추첨에도 들어가요.",
-      "condition": "만 19세 이상 SOL트래블(마스터)·SOL트립앤샵(VISA) 체크카드 이용자가 대상이고, 응모가 따로 필요해요.",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "added": "2026-12-02",
-      "url": "https://www.thevaluenews.co.kr/news/203853",
-      "source_url": "https://www.g-enews.com/article/Finance/2026/12/202612011558329206bb91c46fcd_1",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Shinhan SOL Travel check card: spend ₩30,000 (overseas counts) for a points draw",
-        "reward": "Draw for 30,000 My Shinhan Points (1,026), 10,000 points (700), or a Twosome Americano (300)",
-        "desc": "Enter the event and spend ₩30,000 or more in total at home or abroad with a SOL Travel check card to join the 30,000-point draw. Using the overseas auto top-up enters you for coffee, and a new card enters you for 10,000 points.",
-        "condition": "For SOL Travel (Mastercard) and SOL Trip & Shop (Visa) check card users aged 19+; you must enter separately.",
-        "cta": "Read article"
-      }
-    },
-    {
       "id": "seoul-boduritv-sub-2611",
       "cat": "gov",
       "region": "kr",
@@ -952,6 +885,72 @@
         "desc": "Take a photo with a giant Bearista inflatable at a CapitaLand mall and post it to your feed. Follow and tag @CapitaLandMallsSG, @StarbucksSG and @CapitaStarSG, and tag a friend.",
         "condition": "Your account must be public; no purchase is needed.",
         "cta": "View announcement"
+      }
+    },
+    {
+      "id": "npay-clicks-20261203",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/3)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-03",
+      "added": "2026-12-03",
+      "url": "https://eomisae.co.kr/ec/214173697",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (3 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "sg-ikea-vinterland-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "IKEA 탐피네스 크리스마스 빈터랜드, 저녁 인공 눈 무료",
+      "reward": "인공 눈 쇼, 주말 크리스마스 영화, 아이 스티커 트레일 무료",
+      "desc": "12월 4~6일, 11~13일, 18~20일 주말마다 IKEA 탐피네스에서 크리스마스 마켓이 열려요. 4~6일과 11~13일엔 저녁 6시부터 8시 45분까지 1층 입구에서 30분마다 15분씩 인공 눈이 내려요.",
+      "condition": "구경과 눈 쇼는 누구나 무료고, 키즈 워크숍은 사전 등록, 뷔페와 마켓 먹거리는 유료예요.",
+      "start": "2026-12-04",
+      "end": "2026-12-20",
+      "added": "2026-12-03",
+      "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
+      "source_url": "https://thesmartlocal.com/read/ikea-christmas-vinterland/amp/",
+      "cta": "행사 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "IKEA Tampines Christmas Vinterland with free evening snowfall",
+        "reward": "Free snowfall shows, weekend Christmas movies and a kids' sticker trail",
+        "desc": "IKEA Tampines hosts a Christmas market on the weekends of 4–6, 11–13 and 18–20 Dec. On 4–6 and 11–13 Dec, snow falls at the Level 1 entrance from 6pm to 8:45pm in 15-minute sessions every half hour.",
+        "condition": "Browsing and the snowfall are free for everyone; kids' workshops need registration, and the buffet and market food are paid.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-honeycombers-xmas-giveaway-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "entry",
+      "title": "허니콤버스 크리스마스 경품, 호텔 숙박·정수기 추첨",
+      "reward": "파크로열 컬렉션 마리나베이 1박, 정수기, 페이셜·다이닝 바우처 등 총 S$3,600어치 (8명)",
+      "desc": "싱가포르 생활 매체 허니콤버스가 여는 크리스마스 경품 이벤트예요. 페이지의 폼에 정보를 적고 간단한 질문 하나에 답하면 응모돼요.",
+      "condition": "당첨자는 이메일로 연락받고, 경품은 싱가포르에서 직접 받아야 해요.",
+      "end": "2026-12-14",
+      "added": "2026-12-03",
+      "url": "https://thehoneycombers.com/singapore/christmas-giveaway-singapore/",
+      "cta": "응모하러 가기",
+      "citizen_only": false,
+      "en": {
+        "title": "Honeycombers Christmas giveaway: win a hotel stay or a water purifier",
+        "reward": "Prizes worth about S$3,600 in total, incl. a night at PARKROYAL COLLECTION Marina Bay, a water purifier, facial and dining vouchers (8 winners)",
+        "desc": "Singapore lifestyle site Honeycombers is running a Christmas giveaway. Fill in the form on the page and answer one simple question to enter.",
+        "condition": "Winners are notified by email and must be in Singapore to collect their prizes.",
+        "cta": "Enter now"
       }
     }
   ],
