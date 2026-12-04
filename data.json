@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-04T00:26:27+08:00",
+  "updated": "2026-12-05T00:31:23+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -69,44 +69,6 @@
           "Converting doesn't extend expiry dates"
         ],
         "cta": "Check with Korean Air"
-      }
-    },
-    {
-      "id": "toss-facepay-change-1113",
-      "cat": "toss",
-      "type": "info",
-      "title": "토스 페이스페이 적립 방식 변경",
-      "desc": "11월 13일 결제분부터 전액 3% 적립이 끝나고, 결제할 때마다 0.2~3% 사이로 적립돼요. 월 최대 1만 포인트 한도는 그대로예요.",
-      "badge": "11/13부터",
-      "added": "2026-11-21",
-      "url": "https://toss.im/notices/25870",
-      "cta": "공지 보기",
-      "region": "kr",
-      "abroad": true,
-      "en": {
-        "title": "Toss FacePay rewards changed",
-        "desc": "From 13 Nov, the flat 3% back ends and each payment earns between 0.2% and 3%. The monthly cap of 10,000 points stays.",
-        "badge": "From 11/13",
-        "cta": "Read notice"
-      }
-    },
-    {
-      "id": "toss-phishing-1105",
-      "cat": "toss",
-      "type": "info",
-      "title": "토스 사칭 가짜 이벤트 주의",
-      "desc": "토스를 사칭한 가짜 이벤트 사이트가 개인정보와 문자 인증번호를 입력하게 유도하고 있어요. 이벤트는 토스 앱 안에서 직접 확인하는 게 안전해요.",
-      "badge": "주의",
-      "added": "2026-11-21",
-      "url": "https://toss.im/notices/25904",
-      "cta": "공지 보기",
-      "region": "kr",
-      "abroad": true,
-      "en": {
-        "title": "Beware of fake Toss promotions",
-        "desc": "Fake event sites pretending to be Toss are asking for personal details and SMS codes. Only trust events shown inside the Toss app.",
-        "badge": "Warning",
-        "cta": "Read notice"
       }
     },
     {
@@ -911,26 +873,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261204",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/4)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-04",
-      "added": "2026-12-04",
-      "url": "https://eomisae.co.kr/ec/214333630",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (4 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "yeogi-cruise-draw-2612",
       "cat": "etc",
       "region": "kr",
@@ -951,6 +893,72 @@
         "desc": "On the event page in the Yeogi Eottae app, pick a Mediterranean, North America or Southeast Asia (Singapore, Malaysia, Thailand) cruise and enter. You can enter once a day, and more entries raise your chances.",
         "condition": "No purchase needed, just enter in the Yeogi Eottae app; check the app for the number of winners and coupon terms.",
         "cta": "Read article"
+      }
+    },
+    {
+      "id": "npay-clicks-20261205",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/5)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-05",
+      "added": "2026-12-05",
+      "url": "https://eomisae.co.kr/ec/214488708",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (5 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "musinsa-1000man-draw-2611",
+      "cat": "shop",
+      "region": "kr",
+      "type": "entry",
+      "title": "무신사 오늘의 미션 하고 1,000만 포인트 추첨",
+      "reward": "추첨으로 5,000명에게 무신사머니 포인트 (총 1,000만 원)",
+      "desc": "무신사 앱 '오늘의 미션'에서 출석체크, 무퀴즈, 무신사머니 포인트 모으기를 하면 미션마다 하루 한 장씩 응모권이 자동으로 쌓여요. 당첨 포인트는 12월 14일 저녁 6시까지 들어오고, 쓰려면 무신사머니에 가입해야 해요.",
+      "condition": "구매 없이 참여할 수 있지만 앱 로그인, 본인인증, 마케팅 수신 동의, 기기 알림 켜기가 모두 필요해요.",
+      "start": "2026-11-20",
+      "end": "2026-12-11",
+      "added": "2026-12-05",
+      "url": "https://www.musinsa.com/content/1565292232987763711",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Musinsa daily missions: ₩10 million points draw",
+        "reward": "Draw for Musinsa Money points, ₩10 million in total across 5,000 winners",
+        "desc": "In the Musinsa app's 'Today's Missions', checking in, the Mu-Quiz and the Musinsa Money points mission each add one entry a day automatically. Winning points arrive by 6pm on 14 Dec, and you need a Musinsa Money account to spend them.",
+        "condition": "No purchase needed, but you must log in to the app, verify your identity, accept marketing messages and turn on notifications.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "oka-consular-survey-2026",
+      "cat": "gov",
+      "region": "global",
+      "type": "entry",
+      "title": "재외공관 영사서비스 만족도 조사, 12월 7일 마감",
+      "reward": "추첨으로 아이패드 1명, 에어팟 5명, 10달러 기프트카드 600명",
+      "desc": "재외동포청이 대사관·총영사관 영사서비스 만족도 설문을 받고 있고, 응답하면 경품 추첨에 들어가요. 설문 링크는 안내 기사에 있고, 당첨자는 12월 17일 오후 2시(한국 시간)에 발표해요.",
+      "condition": "해외에 살거나 머무는 한국 국민 중 대사관·총영사관에서 영사 업무를 본 사람이 대상이에요.",
+      "start": "2026-09-07",
+      "end": "2026-12-07",
+      "added": "2026-12-05",
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=61386",
+      "source_url": "https://www.koreatimes.net/korean-community/180314",
+      "cta": "안내 기사 보기",
+      "en": {
+        "title": "Korean consular services satisfaction survey, closes 7 Dec",
+        "reward": "Draw for 1 iPad, 5 AirPods and 600 US$10 gift cards",
+        "desc": "The Overseas Koreans Agency is surveying satisfaction with embassy and consulate services, and every response enters a prize draw. The survey link is in the linked article, and winners are announced at 2pm KST on 17 Dec.",
+        "condition": "For Korean nationals living or staying abroad who have used consular services at a Korean embassy or consulate.",
+        "cta": "Read notice"
       }
     }
   ],
