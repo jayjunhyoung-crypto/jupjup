@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-05T00:31:23+08:00",
+  "updated": "2026-12-06T00:29:13+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -896,20 +896,20 @@
       }
     },
     {
-      "id": "npay-clicks-20261205",
+      "id": "npay-clicks-20261206",
       "cat": "npay",
       "region": "kr",
       "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/5)",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/6)",
       "reward": "링크마다 소액 네이버페이 포인트",
       "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-05",
-      "added": "2026-12-05",
-      "url": "https://eomisae.co.kr/ec/214488708",
+      "end": "2026-12-06",
+      "added": "2026-12-06",
+      "url": "https://eomisae.co.kr/ec/214624478",
       "cta": "모음 글 보기",
       "abroad": true,
       "en": {
-        "title": "Today's Naver Pay click-reward roundup (5 Dec)",
+        "title": "Today's Naver Pay click-reward roundup (6 Dec)",
         "reward": "Small Naver Pay points per link",
         "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
         "cta": "Open roundup"
