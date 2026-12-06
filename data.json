@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-06T00:29:13+08:00",
+  "updated": "2026-12-07T00:36:48+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -444,8 +444,8 @@
       "type": "free",
       "title": "가든스 바이 더 베이 가든 랩소디 크리스마스 스페셜 무료",
       "reward": "슈퍼트리 크리스마스 조명·음악 쇼 무료 관람",
-      "desc": "11월 27일부터 1월 3일까지 슈퍼트리 그로브의 가든 랩소디가 크리스마스 노래로 바뀌어요. 매일 저녁 7시 45분과 8시 45분에 하고, 12월 11일까지와 12월 31일~1월 3일에는 9시 35분 회차도 있어요.",
-      "condition": "쇼는 누구나 무료고, 옆에서 열리는 크리스마스 원더랜드는 따로 표를 사야 해요.",
+      "desc": "11월 27일부터 1월 3일까지 슈퍼트리 그로브의 가든 랩소디가 크리스마스 노래로 바뀌어요. 매일 저녁 7시 45분과 8시 45분에 하고, 12월 11일까지와 12월 23일부터는 9시 35분 회차도 있어요.",
+      "condition": "쇼는 World of Plants 쪽에서 누구나 무료로 보고, 저녁 5시 30분 이후 슈퍼트리 그로브 안은 크리스마스 원더랜드 표가 있어야 들어가요.",
       "start": "2026-11-27",
       "end": "2027-01-03",
       "added": "2026-11-27",
@@ -455,32 +455,9 @@
       "en": {
         "title": "Garden Rhapsody Christmas Special at Gardens by the Bay (free)",
         "reward": "Free Supertree Christmas light and music show",
-        "desc": "From 27 Nov to 3 Jan, Garden Rhapsody at the Supertree Grove switches to Christmas songs. Shows run daily at 7.45pm and 8.45pm, with an extra 9.35pm show until 11 Dec and from 31 Dec to 3 Jan.",
-        "condition": "The show is free for everyone. Christmas Wonderland next door needs a separate ticket.",
+        "desc": "From 27 Nov to 3 Jan, Garden Rhapsody at the Supertree Grove switches to Christmas songs. Shows run daily at 7.45pm and 8.45pm, with an extra 9.35pm show until 11 Dec and again from 23 Dec.",
+        "condition": "Anyone can watch for free from the World of Plants area; after 5.30pm the Supertree Grove itself needs a Christmas Wonderland ticket.",
         "cta": "See showtimes"
-      }
-    },
-    {
-      "id": "sg-esplanade-voices-2026",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "에스플라네이드 Voices 노래 축제 무료 공연",
-      "reward": "아카펠라·합창·싱어롱 무료 공연",
-      "desc": "12월 3일부터 6일까지 에스플라네이드에서 아카펠라, 클래식 성악, 오리지널곡, 만다린 팝 싱어롱 같은 무료 공연이 이어져요. 유료 콘서트 몇 개를 빼면 대부분 그냥 가서 보면 돼요.",
-      "condition": "Voices Lounge 두 공연(12월 3·4일)은 무료지만 미리 등록해야 해요.",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "added": "2026-11-27",
-      "url": "https://www.esplanade.com/voices",
-      "cta": "공연 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Voices festival at Esplanade: free shows",
-        "reward": "Free a cappella, choral and sing-along shows",
-        "desc": "From 3 to 6 Dec, Esplanade hosts free a cappella showcases, classical voice performances, original songs and a Mandopop sing-along. Apart from a few ticketed concerts, you can just walk in.",
-        "condition": "The two Voices Lounge sessions (3 and 4 Dec) are free but need registration.",
-        "cta": "View programme"
       }
     },
     {
@@ -758,52 +735,6 @@
       }
     },
     {
-      "id": "seoul-boduritv-sub-2611",
-      "cat": "gov",
-      "region": "kr",
-      "type": "entry",
-      "title": "서울시 보들이TV 구독·댓글 남기고 편의점 상품권 추첨",
-      "reward": "편의점 상품권 5천 원 (당첨 인원 비공개)",
-      "desc": "서울시보건환경연구원 유튜브 '보들이TV' 이벤트 영상을 보고 구독과 댓글을 남긴 뒤, 인증 화면 두 장을 안내 링크로 올리면 응모돼요. 결과는 12월 7일에 홈페이지와 문자로 알려줘요.",
-      "condition": "누구나 참여할 수 있고 유튜브 계정만 있으면 돼요.",
-      "start": "2026-11-24",
-      "end": "2026-12-06",
-      "added": "2026-12-02",
-      "url": "https://mediahub.seoul.go.kr/missions/2000324",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Seoul's Boduri TV: subscribe and comment to win a convenience store voucher",
-        "reward": "₩5,000 convenience store voucher (number of winners not stated)",
-        "desc": "Watch the event video on the Seoul Institute of Health and Environment's 'Boduri TV' YouTube channel, subscribe and comment, then upload two proof screenshots via the linked form. Winners are announced on 7 Dec on the website and by text.",
-        "condition": "Open to anyone with a YouTube account.",
-        "cta": "View event"
-      }
-    },
-    {
-      "id": "sg-google-pixel-space-2611",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "오차드 구글 픽셀 스페이스, 포토부스 찍고 한정 굿즈 받기",
-      "reward": "구글 한정판 굿즈(현장 증정, 재고 소진 시 종료)",
-      "desc": "만다린 갤러리 앞 구글 픽셀 스페이스 팝업에서 크리스마스 포토부스로 사진을 찍고 SNS에 올리면 한정판 굿즈를 바로 받아요. 매일 오전 10시~밤 10시에 열고 마지막 입장은 9시 30분이에요.",
-      "condition": "사진을 SNS에 올려야 하고 구매는 필요 없어요.",
-      "start": "2026-11-20",
-      "end": "2026-12-06",
-      "added": "2026-12-02",
-      "url": "https://store.google.com/sg/magazine/google-pixel-space?hl=en-GB",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Google Pixel Space on Orchard: snap a photo, get free limited-edition swag",
-        "reward": "Limited-edition Google swag on the spot (while stocks last)",
-        "desc": "At the Google Pixel Space pop-up outside Mandarin Gallery, take a photo in the festive photobooth, share it on social media and pick up limited-edition swag on the spot. Open daily 10am to 10pm, last entry 9:30pm.",
-        "condition": "You need to share your photo on social media; no purchase is needed.",
-        "cta": "View event info"
-      }
-    },
-    {
       "id": "sg-capitaland-bearista-contest-2611",
       "cat": "sg",
       "region": "sg",
@@ -896,26 +827,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261206",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/6)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-06",
-      "added": "2026-12-06",
-      "url": "https://eomisae.co.kr/ec/214624478",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (6 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "musinsa-1000man-draw-2611",
       "cat": "shop",
       "region": "kr",
@@ -959,6 +870,74 @@
         "desc": "The Overseas Koreans Agency is surveying satisfaction with embassy and consulate services, and every response enters a prize draw. The survey link is in the linked article, and winners are announced at 2pm KST on 17 Dec.",
         "condition": "For Korean nationals living or staying abroad who have used consular services at a Korean embassy or consulate.",
         "cta": "Read notice"
+      }
+    },
+    {
+      "id": "npay-clicks-20261207",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/7)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-07",
+      "added": "2026-12-07",
+      "url": "https://eomisae.co.kr/ec/214761048",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (7 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "sg-gbtb-bts-supertrees-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "가든스 바이 더 베이 BTS 슈퍼트리 라이트 쇼 무료",
+      "reward": "BTS 노래에 맞춘 15분 슈퍼트리 조명 쇼 무료 관람",
+      "desc": "12월 12일부터 22일까지 매일 밤 9시 35분에 슈퍼트리가 BTS 노래에 맞춰 15분 동안 빛나요. 12월 8일부터 22일까지는 밤 11시부터 새벽 1시까지 슈퍼트리가 빨간색으로 켜져요.",
+      "condition": "World of Plants 쪽(Secret Life of Trees, World of Palms 등)에서는 무료로 보고, 슈퍼트리 그로브 안에서 보려면 크리스마스 원더랜드 표가 필요해요.",
+      "start": "2026-12-12",
+      "end": "2026-12-22",
+      "added": "2026-12-07",
+      "url": "https://www.gardensbythebay.com.sg/en/whats-on/calendar-of-events/garden-rhapsody.html",
+      "source_url": "https://www.gardensbythebay.com.sg/en/about-us/media-room/2026.html",
+      "cta": "공연 시간 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Free BTS Supertrees light show at Gardens by the Bay",
+        "reward": "Free 15-minute Supertree light show set to BTS music",
+        "desc": "From 12 to 22 Dec, the Supertrees light up to BTS songs for 15 minutes every night at 9.35pm. From 8 to 22 Dec, the Supertrees also glow red from 11pm to 1am.",
+        "condition": "Watch for free from the World of Plants area (Secret Life of Trees, World of Palms and more); viewing inside the Supertree Grove needs a Christmas Wonderland ticket.",
+        "cta": "See showtimes"
+      }
+    },
+    {
+      "id": "sg-world-christmas-market-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "포트 캐닝 월드 크리스마스 마켓 무료 입장",
+      "reward": "크리스마스 마켓·대형 트리·라이브 음악 무료 입장",
+      "desc": "12월 10일부터 1월 3일까지 포트 캐닝 공원 METT 호텔 일대에서 크리스마스 마켓이 열리고, 11m가 넘는 진짜 나무 트리와 라이브 음악이 있어요. 월~목은 오후 5시~밤 11시, 금~일은 오후 4시~밤 11시에 열고, 12월 24일과 31일은 새벽 1시까지 해요.",
+      "condition": "표나 사전 등록 없이 누구나 무료로 들어가고, 일부 워크숍·식사 프로그램과 음식·물건 구매는 따로 돈을 내요.",
+      "start": "2026-12-10",
+      "end": "2027-01-03",
+      "added": "2026-12-07",
+      "url": "https://worldchristmasmarket.org/",
+      "source_url": "https://thesmartlocal.com/read/a-christmas-story-world-christmas-market-2026/",
+      "cta": "행사 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "World Christmas Market at Fort Canning (free entry)",
+        "reward": "Free entry to a Christmas market with a giant tree and live music",
+        "desc": "From 10 Dec to 3 Jan, a Christmas market runs around METT Hotel in Fort Canning Park, with a real tree over 11m tall and live music. Open 5pm–11pm Mon–Thu and 4pm–11pm Fri–Sun, until 1am on 24 and 31 Dec.",
+        "condition": "Entry is free with no ticket or registration; some workshops, dining programmes, food and shopping cost extra.",
+        "cta": "View event"
       }
     }
   ],
