@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07T00:36:48+08:00",
+  "updated": "2026-12-08T00:27:52+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -850,49 +850,6 @@
       }
     },
     {
-      "id": "oka-consular-survey-2026",
-      "cat": "gov",
-      "region": "global",
-      "type": "entry",
-      "title": "재외공관 영사서비스 만족도 조사, 12월 7일 마감",
-      "reward": "추첨으로 아이패드 1명, 에어팟 5명, 10달러 기프트카드 600명",
-      "desc": "재외동포청이 대사관·총영사관 영사서비스 만족도 설문을 받고 있고, 응답하면 경품 추첨에 들어가요. 설문 링크는 안내 기사에 있고, 당첨자는 12월 17일 오후 2시(한국 시간)에 발표해요.",
-      "condition": "해외에 살거나 머무는 한국 국민 중 대사관·총영사관에서 영사 업무를 본 사람이 대상이에요.",
-      "start": "2026-09-07",
-      "end": "2026-12-07",
-      "added": "2026-12-05",
-      "url": "https://www.dongponews.net/news/articleView.html?idxno=61386",
-      "source_url": "https://www.koreatimes.net/korean-community/180314",
-      "cta": "안내 기사 보기",
-      "en": {
-        "title": "Korean consular services satisfaction survey, closes 7 Dec",
-        "reward": "Draw for 1 iPad, 5 AirPods and 600 US$10 gift cards",
-        "desc": "The Overseas Koreans Agency is surveying satisfaction with embassy and consulate services, and every response enters a prize draw. The survey link is in the linked article, and winners are announced at 2pm KST on 17 Dec.",
-        "condition": "For Korean nationals living or staying abroad who have used consular services at a Korean embassy or consulate.",
-        "cta": "Read notice"
-      }
-    },
-    {
-      "id": "npay-clicks-20261207",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/7)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-07",
-      "added": "2026-12-07",
-      "url": "https://eomisae.co.kr/ec/214761048",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (7 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "sg-gbtb-bts-supertrees-2612",
       "cat": "sg",
       "region": "sg",
@@ -938,6 +895,73 @@
         "desc": "From 10 Dec to 3 Jan, a Christmas market runs around METT Hotel in Fort Canning Park, with a real tree over 11m tall and live music. Open 5pm–11pm Mon–Thu and 4pm–11pm Fri–Sun, until 1am on 24 and 31 Dec.",
         "condition": "Entry is free with no ticket or registration; some workshops, dining programmes, food and shopping cost extra.",
         "cta": "View event"
+      }
+    },
+    {
+      "id": "npay-clicks-20261208",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/8)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-08",
+      "added": "2026-12-08",
+      "url": "https://eomisae.co.kr/ec/214936425",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (8 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "hana1q-playground-checkin-2612",
+      "cat": "etc",
+      "region": "kr",
+      "type": "entry",
+      "title": "하나원큐 놀이터 12월 출석체크, 별도장 모아 씨앗호떡 추첨",
+      "reward": "추첨으로 750명에게 이디야 씨앗호떡 모바일 쿠폰",
+      "desc": "하나원큐 '놀이터'에서 매일 '오늘의 도장 찍기' 버튼을 3초 누르면 별도장이 찍히고, 많이 모을수록 당첨 확률이 올라가요. 11일과 21일에는 별도장을 더 줘요.",
+      "condition": "만 14세 이상 하나원큐 정회원이면서 놀이터를 구독해야 하고, 당첨자는 2027년 1월 22일까지 따로 안내해요.",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "added": "2026-12-08",
+      "url": "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Hana 1Q Playground December check-in: collect stamps for a hotteok draw",
+        "reward": "Draw for 750 Ediya seed-hotteok mobile coupons",
+        "desc": "In the Hana 1Q app's 'Playground', hold the 'Today's stamp' button for 3 seconds each day to earn a star stamp; the more stamps, the better your odds. You get extra stamps on the 11th and 21st.",
+        "condition": "For full Hana 1Q members aged 14+ who subscribe to Playground; winners are notified individually by 22 Jan 2027.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-ap-cash-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "싱가포르 국민 AP 현금 S$100~250, 12월 8일부터 지급",
+      "reward": "1인 S$100~250 현금 (신청 없이 자동 지급)",
+      "desc": "2027년 기준 21세 이상이고 싱가포르에 사는 국민에게 Assurance Package 마지막 현금이 나와요. PayNow-NRIC 연결자는 12월 8일, 은행 계좌를 등록한 사람은 12월 17일, 나머지는 12월 24일까지 GovCash로 받아요.",
+      "condition": "싱가포르 국민만 받을 수 있고, 금액은 소득(AI)과 보유 주택 수에 따라 달라서 Singpass로 govbenefits에 로그인해 확인해요.",
+      "start": "2026-12-08",
+      "end": "2026-12-24",
+      "added": "2026-12-08",
+      "url": "https://www.govbenefits.gov.sg/government-benefits-schemes/assurance-package/",
+      "source_url": "https://www.mof.gov.sg/news-resources/newsroom/about-3-million-adult-singaporeans-to-receive---100-to--250-of-assurance-package-cash-in-december-2026/",
+      "cta": "govbenefits 보기",
+      "citizen_only": true,
+      "en": {
+        "title": "AP Cash of S$100–250 for Singaporeans, paid from 8 Dec",
+        "reward": "S$100–250 cash per person, paid automatically",
+        "desc": "Singapore citizens living in Singapore and aged 21+ in 2027 get the final Assurance Package cash payout. It arrives on 8 Dec via PayNow-NRIC, by 17 Dec for those who gave bank details, and by 24 Dec via GovCash for everyone else.",
+        "condition": "Citizens only; the amount depends on assessable income and property ownership, so log in to govbenefits with Singpass to check yours.",
+        "cta": "View on govbenefits"
       }
     }
   ],
