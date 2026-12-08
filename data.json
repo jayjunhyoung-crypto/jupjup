@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-08T00:27:52+08:00",
+  "updated": "2026-12-09T00:23:35+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -898,26 +898,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261208",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/8)",
-      "reward": "링크마다 소액 네이버페이 포인트",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-08",
-      "added": "2026-12-08",
-      "url": "https://eomisae.co.kr/ec/214936425",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (8 Dec)",
-        "reward": "Small Naver Pay points per link",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "hana1q-playground-checkin-2612",
       "cat": "etc",
       "region": "kr",
@@ -962,6 +942,26 @@
         "desc": "Singapore citizens living in Singapore and aged 21+ in 2027 get the final Assurance Package cash payout. It arrives on 8 Dec via PayNow-NRIC, by 17 Dec for those who gave bank details, and by 24 Dec via GovCash for everyone else.",
         "condition": "Citizens only; the amount depends on assessable income and property ownership, so log in to govbenefits with Singpass to check yours.",
         "cta": "View on govbenefits"
+      }
+    },
+    {
+      "id": "npay-clicks-20261209",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/9)",
+      "reward": "링크마다 소액 네이버페이 포인트",
+      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
+      "end": "2026-12-09",
+      "added": "2026-12-09",
+      "url": "https://eomisae.co.kr/ec/215107316",
+      "cta": "모음 글 보기",
+      "abroad": true,
+      "en": {
+        "title": "Today's Naver Pay click-reward roundup (9 Dec)",
+        "reward": "Small Naver Pay points per link",
+        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
+        "cta": "Open roundup"
       }
     }
   ],
