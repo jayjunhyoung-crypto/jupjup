@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T00:23:35+08:00",
+  "updated": "2026-12-10T00:23:28+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -945,21 +945,21 @@
       }
     },
     {
-      "id": "npay-clicks-20261209",
+      "id": "npay-clicks-20261210",
       "cat": "npay",
       "region": "kr",
       "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/9)",
-      "reward": "링크마다 소액 네이버페이 포인트",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/10)",
+      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 합계 약 270원)",
       "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-09",
-      "added": "2026-12-09",
-      "url": "https://eomisae.co.kr/ec/215107316",
+      "end": "2026-12-10",
+      "added": "2026-12-10",
+      "url": "https://bbs.ruliweb.com/ps/board/1020/read/109750",
       "cta": "모음 글 보기",
       "abroad": true,
       "en": {
-        "title": "Today's Naver Pay click-reward roundup (9 Dec)",
-        "reward": "Small Naver Pay points per link",
+        "title": "Today's Naver Pay click-reward roundup (10 Dec)",
+        "reward": "Small Naver Pay points per link (about ₩270 in total per the post)",
         "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
         "cta": "Open roundup"
       }
@@ -1797,6 +1797,42 @@
         ],
         "tip": "Riders must be above 7 and below 70; bring photo ID showing a child's age. Latecomers can't board.",
         "cta": "Book a slot"
+      }
+    },
+    {
+      "id": "sg-krisplus",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "cashback",
+      "icon": "✈️",
+      "title": "Kris+ (싱가포르항공)",
+      "tagline": "동네 가게에서 결제하고 마일 적립",
+      "saving": "결제액의 최대 6% 마일 + 1+1 식사 같은 할인",
+      "cost": "무료",
+      "desc": "싱가포르항공이 만든 생활 리워드 앱으로, 싱가포르 2,000곳 넘는 제휴 매장에서 앱으로 결제하면 마일이 쌓여요. 모은 마일은 100마일당 S$1로 제휴 매장 결제에 쓰거나 KrisFlyer 마일로 1:1로 옮길 수 있어요.",
+      "how": [
+        "Kris+ 앱을 설치하고 가입해요",
+        "앱에서 근처 제휴 매장을 찾아 앱으로 결제해요",
+        "쌓인 마일은 다음 결제에 쓰거나 KrisFlyer로 옮겨요"
+      ],
+      "tip": "KrisFlyer로 옮기려면 마일이 쌓인 지 21일 안에 해야 하고, 앱에 남긴 마일은 6개월쯤 지나면 사라져요.",
+      "url": "https://apps.apple.com/app/id1403752831",
+      "cta": "앱 받기",
+      "source_url": "https://www.singaporeair.com/en_UK/ae/ppsclub-krisflyer/use-miles/krisplus/",
+      "added": "2026-12-10",
+      "en": {
+        "title": "Kris+ (Singapore Airlines)",
+        "tagline": "Earn miles paying at local shops",
+        "saving": "Up to 6% back in miles, plus deals like 1-for-1 meals",
+        "cost": "Free",
+        "desc": "Singapore Airlines' lifestyle rewards app earns you miles when you pay through it at 2,000+ partner outlets in Singapore. Spend the miles at partners (100 miles = S$1) or move them 1:1 to KrisFlyer.",
+        "how": [
+          "Install the Kris+ app and sign up",
+          "Find a nearby partner outlet in the app and pay through it",
+          "Spend your miles on your next purchase or move them to KrisFlyer"
+        ],
+        "tip": "Transfers to KrisFlyer must be made within 21 days of earning, and miles left in the app expire after about six months.",
+        "cta": "Get the app"
       }
     }
   ]
