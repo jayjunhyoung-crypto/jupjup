@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-10T00:23:28+08:00",
+  "updated": "2026-12-11T00:23:55+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -632,34 +632,6 @@
       }
     },
     {
-      "id": "sg-krisflyer-vrooms-end-1211",
-      "cat": "air",
-      "region": "sg",
-      "type": "info",
-      "title": "KrisFlyer vRooms, 12월 11일부터 마일로 호텔·렌터카 예약 중단",
-      "desc": "12월 11일부터 KrisFlyer vRooms에서 마일로 새 호텔이나 렌터카를 예약할 수 없어요. 이 방법으로 마일을 쓰려면 12월 10일까지 예약해야 해요.",
-      "points": [
-        "12월 11일 전에 마일로 한 예약은 그대로 유지돼요",
-        "기존 예약 확인과 체크인 문의는 고객센터에서 계속 도와줘요",
-        "남는 마일은 Pelago 액티비티(SGD 1당 100마일, 최소 1,000마일) 같은 다른 곳에 쓸 수 있어요"
-      ],
-      "end": "2026-12-10",
-      "added": "2026-12-01",
-      "url": "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/use-miles/otherways-to-redeem-miles/",
-      "cta": "공지 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "KrisFlyer vRooms stops mile-based hotel and car bookings from 11 Dec",
-        "desc": "From 11 Dec you can no longer redeem miles for new hotel or car rental bookings on KrisFlyer vRooms. Book by 10 Dec if you want to use your miles this way.",
-        "points": [
-          "Redemption bookings made before 11 Dec are not affected",
-          "Customer service will still help with existing reservations and check-in",
-          "You can still use miles elsewhere, such as Pelago activities (100 miles per SGD 1, minimum 1,000 miles)"
-        ],
-        "cta": "View notice"
-      }
-    },
-    {
       "id": "sg-pt-fare-rise-1226",
       "cat": "sg",
       "region": "sg",
@@ -945,21 +917,45 @@
       }
     },
     {
-      "id": "npay-clicks-20261210",
+      "id": "sg-pdd-opening-festival-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "펑골 디지털 디스트릭트 개장 축제, 드론 1,600대 쇼 무료",
+      "reward": "무료 입장, 13일 밤 드론 쇼와 로봇 퍼레이드·테크 체험",
+      "desc": "JTC가 여는 펑골 디지털 디스트릭트(펑골 코스트 MRT역) 개장 축제로, 11~13일 오전 10시부터 밤 10시까지 로봇 퍼레이드, 테크 체험, 공연, 스탬프 랠리가 열려요. 13일 저녁 8시 30분에는 드론 1,600대가 세랑군 저수지 위에서 15분 동안 쇼를 해요.",
+      "condition": "누구나 갈 수 있지만 투어와 일부 워크숍은 미리 신청해야 하고, 드론 쇼는 날씨에 따라 바뀔 수 있어요.",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "added": "2026-12-11",
+      "url": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Opening%20Festival",
+      "source_url": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Drone%20Show",
+      "cta": "축제 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Punggol Digital District opening festival with a free 1,600-drone show",
+        "reward": "Free entry, a drone show on the 13th, plus robot parades and tech activities",
+        "desc": "JTC's opening festival at Punggol Digital District (Punggol Coast MRT) runs 11–13 Dec, 10am–10pm, with robot parades, tech showcases, performances and a stamp rally. On 13 Dec at 8:30pm, 1,600 drones light up the sky over Serangoon Reservoir for 15 minutes.",
+        "condition": "Open to everyone, but the district tour and some workshops need pre-registration, and the drone show depends on the weather.",
+        "cta": "View festival"
+      }
+    },
+    {
+      "id": "npay-clicks-20261211",
       "cat": "npay",
       "region": "kr",
       "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/10)",
-      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 합계 약 270원)",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/11)",
+      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 클릭 합계 수십 원)",
       "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-10",
-      "added": "2026-12-10",
-      "url": "https://bbs.ruliweb.com/ps/board/1020/read/109750",
+      "end": "2026-12-11",
+      "added": "2026-12-11",
+      "url": "https://bbs.ruliweb.com/mobile/board/1020/read/109781",
       "cta": "모음 글 보기",
       "abroad": true,
       "en": {
-        "title": "Today's Naver Pay click-reward roundup (10 Dec)",
-        "reward": "Small Naver Pay points per link (about ₩270 in total per the post)",
+        "title": "Today's Naver Pay click-reward roundup (11 Dec)",
+        "reward": "Small Naver Pay points per link (a few dozen won in clicks per the post)",
         "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
         "cta": "Open roundup"
       }
