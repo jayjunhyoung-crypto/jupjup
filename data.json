@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-11T00:23:55+08:00",
+  "updated": "2026-12-12T00:20:30+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -707,29 +707,6 @@
       }
     },
     {
-      "id": "sg-capitaland-bearista-contest-2611",
-      "cat": "sg",
-      "region": "sg",
-      "type": "entry",
-      "title": "캐피타랜드 몰 베어리스타 사진 올리고 스타벅스 머그 추첨",
-      "reward": "캐피타랜드 한정 스타벅스 머그 + 베어리스타 인형 세트(36.90달러 상당, 8명)",
-      "desc": "캐피타랜드 몰에 있는 대형 베어리스타 풍선과 사진을 찍어 피드에 올리면 응모돼요. @CapitaLandMallsSG, @StarbucksSG, @CapitaStarSG를 팔로우하고 태그한 뒤 친구 한 명도 태그해요.",
-      "condition": "공개 계정이어야 하고 구매는 필요 없어요.",
-      "start": "2026-11-11",
-      "end": "2026-12-11",
-      "added": "2026-12-02",
-      "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/november/capitaland-brews-up-christmas-magic-with-singapores-largest-starbucks-holiday-takeover.html",
-      "cta": "공지 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "CapitaLand malls: post a Bearista photo to win a Starbucks mug",
-        "reward": "CapitaLand-exclusive Starbucks mug with Bearista plush (worth $36.90, 8 winners)",
-        "desc": "Take a photo with a giant Bearista inflatable at a CapitaLand mall and post it to your feed. Follow and tag @CapitaLandMallsSG, @StarbucksSG and @CapitaStarSG, and tag a friend.",
-        "condition": "Your account must be public; no purchase is needed.",
-        "cta": "View announcement"
-      }
-    },
-    {
       "id": "sg-ikea-vinterland-2612",
       "cat": "sg",
       "region": "sg",
@@ -796,29 +773,6 @@
         "desc": "On the event page in the Yeogi Eottae app, pick a Mediterranean, North America or Southeast Asia (Singapore, Malaysia, Thailand) cruise and enter. You can enter once a day, and more entries raise your chances.",
         "condition": "No purchase needed, just enter in the Yeogi Eottae app; check the app for the number of winners and coupon terms.",
         "cta": "Read article"
-      }
-    },
-    {
-      "id": "musinsa-1000man-draw-2611",
-      "cat": "shop",
-      "region": "kr",
-      "type": "entry",
-      "title": "무신사 오늘의 미션 하고 1,000만 포인트 추첨",
-      "reward": "추첨으로 5,000명에게 무신사머니 포인트 (총 1,000만 원)",
-      "desc": "무신사 앱 '오늘의 미션'에서 출석체크, 무퀴즈, 무신사머니 포인트 모으기를 하면 미션마다 하루 한 장씩 응모권이 자동으로 쌓여요. 당첨 포인트는 12월 14일 저녁 6시까지 들어오고, 쓰려면 무신사머니에 가입해야 해요.",
-      "condition": "구매 없이 참여할 수 있지만 앱 로그인, 본인인증, 마케팅 수신 동의, 기기 알림 켜기가 모두 필요해요.",
-      "start": "2026-11-20",
-      "end": "2026-12-11",
-      "added": "2026-12-05",
-      "url": "https://www.musinsa.com/content/1565292232987763711",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Musinsa daily missions: ₩10 million points draw",
-        "reward": "Draw for Musinsa Money points, ₩10 million in total across 5,000 winners",
-        "desc": "In the Musinsa app's 'Today's Missions', checking in, the Mu-Quiz and the Musinsa Money points mission each add one entry a day automatically. Winning points arrive by 6pm on 14 Dec, and you need a Musinsa Money account to spend them.",
-        "condition": "No purchase needed, but you must log in to the app, verify your identity, accept marketing messages and turn on notifications.",
-        "cta": "View event"
       }
     },
     {
@@ -941,23 +895,46 @@
       }
     },
     {
-      "id": "npay-clicks-20261211",
+      "id": "npay-clicks-20261212",
       "cat": "npay",
       "region": "kr",
       "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/11)",
-      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 클릭 합계 수십 원)",
+      "title": "오늘의 네이버페이 클릭 적립 모음 (12/12)",
+      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 클릭 합계 48원)",
       "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-11",
-      "added": "2026-12-11",
-      "url": "https://bbs.ruliweb.com/mobile/board/1020/read/109781",
+      "end": "2026-12-12",
+      "added": "2026-12-12",
+      "url": "https://bbs.ruliweb.com/mobile/board/1020/read/109816",
       "cta": "모음 글 보기",
       "abroad": true,
       "en": {
-        "title": "Today's Naver Pay click-reward roundup (11 Dec)",
-        "reward": "Small Naver Pay points per link (a few dozen won in clicks per the post)",
+        "title": "Today's Naver Pay click-reward roundup (12 Dec)",
+        "reward": "Small Naver Pay points per link (₩48 in clicks per the post)",
         "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
         "cta": "Open roundup"
+      }
+    },
+    {
+      "id": "sg-esplanade-come-together-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "에스플러네이드 Come Together, 12월 저녁마다 무료 공연",
+      "reward": "무료 라이브 공연 (표 없이 바로 관람)",
+      "desc": "에스플러네이드가 12월 31일까지 콘코스와 바닷가 야외극장(DBS Foundation Outdoor Theatre)에서 거의 매일 저녁 무료 공연을 열어요. 날마다 출연진과 시간이 달라서 공식 페이지에서 그날 일정을 보고 가면 돼요.",
+      "condition": "누구나 볼 수 있고 무료 공연은 표를 따로 주지 않으며, 야외 공연은 날씨에 따라 바뀔 수 있어요.",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "added": "2026-12-12",
+      "url": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026",
+      "cta": "공연 일정 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Esplanade's Come Together: free concerts most evenings in December",
+        "reward": "Free live music, no tickets needed",
+        "desc": "Until 31 Dec, Esplanade hosts free shows almost every evening at the Concourse and the waterfront DBS Foundation Outdoor Theatre. Line-ups and times change daily, so check the official page for that day's schedule.",
+        "condition": "Open to everyone with no tickets issued for free shows; outdoor shows may change with the weather.",
+        "cta": "View schedule"
       }
     }
   ],
