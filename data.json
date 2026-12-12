@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-12T00:20:30+08:00",
+  "updated": "2026-12-13T00:37:23+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -895,26 +895,6 @@
       }
     },
     {
-      "id": "npay-clicks-20261212",
-      "cat": "npay",
-      "region": "kr",
-      "type": "free",
-      "title": "오늘의 네이버페이 클릭 적립 모음 (12/12)",
-      "reward": "링크마다 소액 네이버페이 포인트 (글 기준 클릭 합계 48원)",
-      "desc": "커뮤니티에 오늘 올라온 네이버페이 클릭 적립 링크 모음이에요. 네이버에 로그인한 채로 하나씩 누르면 돼요.",
-      "end": "2026-12-12",
-      "added": "2026-12-12",
-      "url": "https://bbs.ruliweb.com/mobile/board/1020/read/109816",
-      "cta": "모음 글 보기",
-      "abroad": true,
-      "en": {
-        "title": "Today's Naver Pay click-reward roundup (12 Dec)",
-        "reward": "Small Naver Pay points per link (₩48 in clicks per the post)",
-        "desc": "A community roundup of today's Naver Pay click-reward links. Stay logged in to Naver and tap them one by one.",
-        "cta": "Open roundup"
-      }
-    },
-    {
       "id": "sg-esplanade-come-together-2612",
       "cat": "sg",
       "region": "sg",
@@ -935,6 +915,54 @@
         "desc": "Until 31 Dec, Esplanade hosts free shows almost every evening at the Concourse and the waterfront DBS Foundation Outdoor Theatre. Line-ups and times change daily, so check the official page for that day's schedule.",
         "condition": "Open to everyone with no tickets issued for free shows; outdoor shows may change with the weather.",
         "cta": "View schedule"
+      }
+    },
+    {
+      "id": "hana1q-yearend-gift-draw-2612",
+      "cat": "etc",
+      "region": "kr",
+      "type": "free",
+      "title": "하나원큐 놀이터 연말 선물 뽑기, 매주 100% 당첨",
+      "reward": "투썸 떠먹는 스초생, 2027 재정 운세 쿠폰, 랜덤 캐시 중 하나",
+      "desc": "하나원큐 이벤트 페이지에서 [연말 선물 뽑기]를 누르면 선물 하나가 바로 당첨돼요. 12월 27일까지 주마다 한 번씩 최대 3번 뽑을 수 있고, 1주차는 13일(일)까지예요.",
+      "condition": "만 14세 이상이면서 하나원큐 이용 등록과 돈통이 있고 놀이터를 구독한 손님만 참여할 수 있어요.",
+      "start": "2026-12-07",
+      "end": "2026-12-27",
+      "added": "2026-12-13",
+      "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
+      "source_url": "https://m.kebhana.com/cont/event/new/event01/1529591_152465.jsp",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Hana 1Q Playground year-end gift draw: a guaranteed prize every week",
+        "reward": "One of: Twosome Place strawberry choco cake cup, a 2027 money-fortune coupon, or random cash",
+        "desc": "Tap [Year-end gift draw] on the Hana 1Q event page and you instantly win one gift. You can draw once a week, up to 3 times, until 27 Dec; week 1 ends on Sun 13 Dec.",
+        "condition": "For Hana 1Q customers aged 14+ who have completed app registration, hold a Dontong account and subscribe to Playground.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-one-countdown-2027-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "새해 카운트다운, 칼랑·동네 6곳에서 무료 불꽃놀이",
+      "reward": "무료 불꽃놀이와 공연 (무료 구역은 표 없이 입장)",
+      "desc": "12월 31일 더 칼랑(The Kallang)에서 밤 9시부터 자정까지 네 번에 나눠 모두 35분 동안 불꽃놀이를 하고, OCBC 스퀘어와 워터스포츠센터 2층 구역은 무료로 즐길 수 있어요. PA도 분레이·킷홍·이순·펑골·탐피네스·우드랜즈 6곳에서 동네 카운트다운을 열고, 원펑골·탐피네스·우드랜즈 워터프런트에서는 불꽃놀이도 해요.",
+      "condition": "누구나 갈 수 있지만 칼랑 콘서트·비치클럽과 킷홍 동네 행사는 표가 필요하고, 시간은 바뀔 수 있어요.",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "added": "2026-12-13",
+      "url": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown.html",
+      "source_url": "https://www.pa.gov.sg/our-programmes/nationalcelebrations/countdown/",
+      "cta": "행사 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "New Year countdown: free fireworks at The Kallang and 6 heartland sites",
+        "reward": "Free fireworks and performances (no tickets for the free zones)",
+        "desc": "On 31 Dec, The Kallang runs 35 minutes of fireworks in four bursts between 9pm and midnight, and the OCBC Square and Water Sports Centre (Level 2) zones are free. The People's Association also hosts heartland countdowns at Boon Lay, Keat Hong, Nee Soon, Punggol, Tampines and Woodlands, with fireworks at One Punggol, Tampines and Woodlands Waterfront.",
+        "condition": "Open to all, but The Kallang's concert and beach club and the Keat Hong heartland event need tickets; timings may change.",
+        "cta": "View event details"
       }
     }
   ],
